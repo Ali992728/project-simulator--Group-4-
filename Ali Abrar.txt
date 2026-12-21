@@ -1,0 +1,19 @@
+1. Learner Dashboard Design
+
+Designed the personalized learner dashboard with saved skills, learning request history, and an overview of learner activities.
+
+2. Recommended Mentors Section
+
+Designed the recommendation section displaying suitable mentors based on learners' interests, desired skills, and location.
+
+3. Skill Discovery & Search Interface
+
+Designed the skill discovery page with a search bar and filters for skill, category, and local area, along with mentor cards.
+
+4. Mentor Public Profile & Details
+
+Designed the public mentor profile displaying biography, ratings, teaching skills, and other relevant information.
+
+5. Learning Request & Skill Swap Actions
+
+Designed the profile action buttons for sending learning requests and proposing mutual skill swaps.
