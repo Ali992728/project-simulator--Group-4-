@@ -1,0 +1,3 @@
+3. OTP Verification Interface
+
+Designed the OTP verification popup for confirming user registration through mobile or email.

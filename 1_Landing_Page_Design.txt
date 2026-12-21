@@ -1,0 +1,3 @@
+1. Landing Page Design
+
+Designed the homepage of SkillSwap, featuring the hero section, platform introduction, key features, user reviews, and Login / Get Started navigation buttons.
